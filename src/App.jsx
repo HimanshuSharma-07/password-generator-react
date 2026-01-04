@@ -41,12 +41,12 @@ const App = () => {
           ref={passwordRef}
         />
         <button
-          
+
           className='outline-none bg-blue-700 text-white px-3 py-0.5 shrink-0'
         >copy</button>
 
       </div>
-      <div className='flex text-sm gap-x-2'>
+      <div className='flex text-sm gap-x-2 '>
         <div className='flex items-center gap-x-1'>
           <input
             type="range"
@@ -58,11 +58,16 @@ const App = () => {
           />
           <label>Length: {length}</label>
 
-            <input 
-            type="checkbox" 
-            />
-          <label htmlFor="">Cha</label>  
-          
+          <input
+            type="checkbox"
+          />
+          <label htmlFor="">Numbers</label>
+
+          <input
+            type="checkbox"
+          />
+          <label htmlFor="">Characters</label>
+
         </div>
 
 
